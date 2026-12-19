@@ -1,0 +1,25 @@
+{
+ "handshake_bytes": {
+  "v1_json": 137,
+  "v3_hybrid_once": 2464
+ },
+ "payout_swap_detected": true,
+ "payout_commitment_ok": true,
+ "receipt_verify": true,
+ "mmr": {
+  "shares": 1000,
+  "peaks": 6,
+  "root": "caee02a27cec4730"
+ },
+ "duplicate_blocked": true,
+ "stale_blocked": true,
+ "withhold_detectable": true,
+ "submit_bytes": {
+  "v1_json": 106,
+  "v3_binary": 62,
+  "saving_pct": 41.5
+ },
+ "receipt_bytes": 118,
+ "v1_json_parse_us": 3.51,
+ "v3_unframe_verify_us": 2.7
+}

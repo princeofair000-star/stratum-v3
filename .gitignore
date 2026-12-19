@@ -1,0 +1,6 @@
+# Internal launch material: approved drafts and outreach planning stay local.
+docs/
+# Local simulation output written to the repository root.
+/results.json
+__pycache__/
+*.pyc

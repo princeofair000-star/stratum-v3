@@ -1,0 +1,32 @@
+{
+  "version": "0.1-draft",
+  "note": "HMAC stand-in signatures; ML-KEM/ML-DSA sizes accounted not executed",
+  "frame": {
+    "extension": "0x8003",
+    "header_bytes": 6,
+    "share_frame_hex": "0380053800000100000000000000070000000100000000f153652a00000001ad184a8fd541226ea941f112e7caf531e4fc2f12008dbb7eb85983391ad28a",
+    "share_frame_len": 62
+  },
+  "job": {
+    "frame_hex": "0380036c0000010000000000000000000020d9420a614d2d0ee28086765abc82824af11639791e3437f11bf55e7682d102bb73c39f9b63a3550edefede0bed503965f63aecaf335f46989eeb48356f30117931d126126e404aee942f9a7e28bfebaabbdac0b675d89230c9a0b7198420abce",
+    "len": 114,
+    "payout_commitment_sha256": "73c39f9b63a3550edefede0bed503965f63aecaf335f46989eeb48356f301179"
+  },
+  "share": {
+    "payload_hex": "0100000000000000070000000100000000f153652a00000001ad184a8fd541226ea941f112e7caf531e4fc2f12008dbb7eb85983391ad28a",
+    "len": 56
+  },
+  "receipt": {
+    "frame_hex": "03800670000001000000000000000100000000000000846ccbf5dd2cca1767276dcd9953f29bdac4501aa04c33eb4c0a60c3c1fb6f7c250fe1acaa6d79fcd7793fdb637bb631cdf781f0e5f225ded7b85d170fbac470bc80c3161401463a6aa025c39d9c5538b58c6fea8411c32c49aa788e34de9493",
+    "len": 118
+  },
+  "mmr_after_1_share_root": "250fe1acaa6d79fcd7793fdb637bb631cdf781f0e5f225ded7b85d170fbac470",
+  "expected": {
+    "duplicate": "DUPLICATE",
+    "stale_epoch": "STALE_EPOCH",
+    "submit_bytes_v1_json": 106,
+    "submit_bytes_v3_binary": 62,
+    "receipt_bytes": 118,
+    "handshake_bytes_v3_hybrid_once": 2464
+  }
+}
